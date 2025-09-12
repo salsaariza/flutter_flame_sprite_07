@@ -1,9 +1,11 @@
 import 'package:flame/game.dart';
-import 'package:sprite_07/components/player_sprite_component_animation_full.dart';
+import 'package:flame/events.dart';
+import 'components/player_sprite_component_animation_full.dart';
 import 'package:flutter/material.dart';
 
-class MyGame extends FlameGame {
-  @override
+
+class MyGame extends FlameGame with HasKeyboardHandlerComponents {
+@override
   void onLoad() async {
     super.onLoad();
     add(PlayerSpriteSheetComponentAnimationFull());
@@ -11,5 +13,5 @@ class MyGame extends FlameGame {
 }
 
 void main() async {
-  runApp(GameWidget(game: MyGame()));
+runApp (GameWidget(game: MyGame()));
 }
